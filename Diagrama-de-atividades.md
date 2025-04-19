@@ -1,3 +1,7 @@
+# Link do video explicativo
+
+http:...
+
 # Sobre as atividades do diagrama
 
 O Sistema Smart Cert se concentra em 3 atividades principais, o cadastro de participantes, cadastro de eventos e o por fim a geração de certificados
