@@ -16,5 +16,5 @@ O Sistema Smart Cert se concentra em 3 atividades principais, o cadastro de part
 
 # Geração de certificados
 
-![image](https://github.com/user-attachments/assets/012b6eb7-d40a-47d0-b531-4c8f98849329)
+![image](https://github.com/user-attachments/assets/c7baf8b2-a82c-49af-a7c8-342895f5dbe6)
 
