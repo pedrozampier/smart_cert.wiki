@@ -3,3 +3,4 @@ O SmartCert é um sistema em PHP para geração automática de certificados em P
 Saiba mais:  
 **1.** [Descrição](https://github.com/pedrozampier/smart_cert/wiki/Descri%C3%A7%C3%A3o-do-Projeto)  
 **2.** [Mantenedores](https://github.com/pedrozampier/smart_cert/wiki/Mantenedores)
+**3.** [Diagrama de Atividades](https://github.com/pedrozampier/smart_cert/wiki/Diagrama-de-atividades)
