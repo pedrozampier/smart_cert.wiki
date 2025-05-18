@@ -7,4 +7,9 @@
 - Autenticação do usuário (login)
 - Áreas restritas da aplicação
 - Testes das funcionalidades implementadas
+
+# Link das PR's
+
+[Criação da tela de Login e home de usuário](https://github.com/pedrozampier/smart_cert/pull/1)
+
     
