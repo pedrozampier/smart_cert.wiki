@@ -11,5 +11,7 @@
 # Link das PR's
 
 [Criação da tela de Login e home de usuário](https://github.com/pedrozampier/smart_cert/pull/1)
+[Criação da tela de home para administrador(https://github.com/pedrozampier/smart_cert/pull/2)
+
 
     
