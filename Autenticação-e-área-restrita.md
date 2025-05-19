@@ -16,5 +16,7 @@
 
 [BackEnd para toda autenticação](https://github.com/pedrozampier/smart_cert/pull/3)
 
+[Criação de testes e midleware para guest](https://github.com/pedrozampier/smart_cert/pull/4)
+
 
     
