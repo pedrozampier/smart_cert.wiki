@@ -18,5 +18,36 @@
 
 [Criação de testes e midleware para guest](https://github.com/pedrozampier/smart_cert/pull/4)
 
+# Dados dos usuários
+Para os dados de usuários foi criado um populate, neste populate é criado dois usuários, um administrador e um usuário comum.
+Para popular o banco de dados execute os seguintes comandos:
+
+`./run db:reset`
+
+`./run db:populate`
+
+# Dados de Login Admin
+
+## Email:
+
+`admin@example.com`
+
+## Senha:
+
+`admin*1212`
+
+# Dados de login Usuário comum:
+
+## Email:
+
+`user@example.com`
+
+## Senha:
+
+`user*1212`
+
+# Testes:
+
+`docker-compose exec php_test ./vendor/bin/codecept run acceptance`
 
     
