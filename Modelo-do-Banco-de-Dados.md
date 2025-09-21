@@ -6,5 +6,4 @@
 
 O modelo foi feito para suportar as atividades apresentadas no diagrama de atividas do SmartCert, ele possui a estrutura necessária para armazenar dados de organizadores, certificados, eventos e participantes.
 
-<img width="864" height="492" alt="image" src="https://github.com/user-attachments/assets/0e49bc59-a724-41aa-8be9-1bbb754d450d" />
-
+<img width="864" height="498" alt="image" src="https://github.com/user-attachments/assets/1a0f2366-15e9-4ee4-81c8-949937588b51" />
