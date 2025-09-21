@@ -8,4 +8,5 @@ O modelo foi feito para suportar as atividades apresentadas no diagrama de ativi
 
 OBS: Percebemos após a postagem do vídeo explicativo sobre o modelo de banco, que acabamos deixando passar uma coluna importante na tabela de eventos, a descrição do evento, ela não estava presente no modelo até o momento da gravação, mas já foi devidamente atualizada no print abaixo 
 
-![image](https://github.com/user-attachments/assets/db9c84ab-a3c1-4989-b72b-caded2bbac50)
+<img width="864" height="492" alt="image" src="https://github.com/user-attachments/assets/0e49bc59-a724-41aa-8be9-1bbb754d450d" />
+
