@@ -1,6 +1,6 @@
 # Video
 
-[Link do vídeo](https://youtu.be/2ZO0V12W8yI)
+[Link do vídeo](https://drive.google.com/file/d/1KJqa9-5HVDfZovqXfJoaQuTCimocHw4y/view?usp=sharing)
 
 # Sobre o modelo do Banco
 
