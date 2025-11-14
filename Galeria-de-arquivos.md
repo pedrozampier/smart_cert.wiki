@@ -11,7 +11,7 @@
 
 # Link das PR's
 
-[Implementação da galeria de imagens](https://github.com/pedrozampier/smart_cert/pull/9)
+[Implementação da galeria de imagens](https://github.com/pedrozampier/smart_cert/pull/12)
 
 
 # Testes:
