@@ -12,7 +12,7 @@
 
 # Link das PR's
 
-[Implementação de CRUD de Usuários](https://github.com/pedrozampier/smart_cert/pull/9)
+[Implementação da relação NxN](https://github.com/pedrozampier/smart_cert/pull/15)
 
 
 # Testes:
