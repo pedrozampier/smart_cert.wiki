@@ -1,8 +1,8 @@
 # Vídeo explicativo
-[Link do video]()
+[Link do video](https://drive.google.com/file/d/1R8uA-_l2eKMAW5NasknjtkRgwNyqzEY0/view?usp=sharing)
 # Informações da entrega
 
-- inserção de requisições AJAX para busca de eventos criados pelo usuário
+- Inserção de requisições AJAX para busca de eventos criados pelo usuário
 
 # Link das PR's
 
@@ -11,6 +11,6 @@
 
 # Testes:
 
-`docker-compose exec php_test ./vendor/bin/codecept run acceptance`
+`docker-compose exec php_test ./vendor/bin/codecept run acceptance Events/EventSearchAjaxCest`
 
     
