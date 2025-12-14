@@ -1,16 +1,27 @@
 # Vídeo explicativo
-[Link do video](https://drive.google.com/file/d/1R8uA-_l2eKMAW5NasknjtkRgwNyqzEY0/view?usp=sharing)
+[Link do vídeo](https://drive.google.com/file/d/1R8uA-_l2eKMAW5NasknjtkRgwNyqzEY0/view?usp=sharing)
+
 # Informações da entrega
 
-- Inserção de requisições AJAX para busca de eventos criados pelo usuário
+- ✨ **Requisições AJAX** para busca de eventos em tempo real
+- 🎨 **Interface interativa** com feedback visual via Toast notifications
+- 🔍 **Busca instantânea** com debounce para otimização
+- 📊 **Renderização dinâmica** de resultados sem reload da página
+- 🧪 **Testes de aceitação** para validar funcionalidade AJAX
 
 # Link das PR's
 
-[Implementação de CRUD de Usuários](https://github.com/pedrozampier/smart_cert/pull/16)
+[Implementação de busca AJAX e notificações Toast](https://github.com/pedrozampier/smart_cert/pull/16)
 
+# 🚀 Funcionalidades AJAX Implementadas
 
-# Testes:
+## 1. Módulo Ajax Utilities
 
-`docker-compose exec php_test ./vendor/bin/codecept run acceptance Events/EventSearchAjaxCest`
+Utilitário para realizar requisições assíncronas:
+- **Método:** `GET`
+- **Headers:** Accept JSON + X-Requested-With
+- **Tratamento de erros:** Try/catch com feedback visual
+- **Credenciais:** Same-origin para manter sessão
 
-    
+```javascript
+const response = await Ajax.get([/events/search?q=${searchTerm}](http://_vscodecontentref_/0));
