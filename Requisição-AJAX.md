@@ -1,5 +1,5 @@
 # Vídeo explicativo
-[Link do vídeo](https://drive.google.com/file/d/1R8uA-_l2eKMAW5NasknjtkRgwNyqzEY0/view?usp=sharing)
+[Link do vídeo](https://drive.google.com/file/d/1Vw3pHUKb4g9kcEOUWOxW7WGgwbmoY4aa/view?usp=sharing)
 
 # Informações da entrega
 
